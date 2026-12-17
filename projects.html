@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Sharique Shafi</title>
+    <meta name="description" content="AI &amp; ML projects, corporate finance valuations, and tools built with AI coding agents by Sharique Shafi.">
+    <link rel="canonical" href="https://sharique-shafi-portfolio.netlify.app/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | Sharique Shafi">
+    <meta property="og:image" content="https://sharique-shafi-portfolio.netlify.app/assets/og-image.jpg">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="background-ambient"></div>
+
+    <div class="top-nav-wrap">
+        <header class="top-nav">
+            <a href="index.html" class="logo">SS.</a>
+            <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="media.html">Media</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-links">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <main id="main-content" class="container">
+        <section class="detail-hero">
+            <h1 class="page-header">Projects</h1>
+            <p class="page-subtitle">Machine learning models, corporate finance valuations, and prototypes built with AI coding agents. Every project is labelled with its exact scope and status.</p>
+        </section>
+
+        <!-- 1. AI & Machine Learning -->
+        <section>
+            <h2 class="section-heading">1. AI &amp; Machine Learning</h2>
+            <div class="grid-2">
+                <article class="card">
+                    <span class="status-badge">MBA / Personal Project · Prototype</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">ArthScore — Credit Scoring &amp; Risk Classification</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Predicting borrower default risk for credit underwriting and post-disbursement monitoring.</p>
+                    <ul class="bullet-list">
+                        <li>Trained a Random Forest model on <strong>10,000+ records</strong>, achieving <strong>AUC 0.9894</strong> and <strong>KS 0.8830</strong>, benchmarked against Logistic Regression and Decision Tree baselines.</li>
+                        <li>Engineered 15+ financial and behavioural features with SMOTENC for class imbalance and a risk-banded Approve / Review / Reject engine.</li>
+                        <li>Built a simulated real-time Probability of Default (PD) monitoring prototype.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">SMOTENC</span></div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">MBA Coursework · End-Term Report</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">Audience Perception Analysis — Jawan (2023) IMDb Reviews</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Quantifying how emotional sentiment in user reviews drives IMDb movie ratings.</p>
+                    <ul class="bullet-list">
+                        <li>Analysed <strong>684 IMDb reviews</strong> using dual-lexicon sentiment (VADER and TextBlob) and domain-filtered keyword mining.</li>
+                        <li>Estimated an OLS regression model explaining <strong>50% of rating variance (R&sup2; = 0.50)</strong>.</li>
+                        <li>Delivered five evidence-based marketing and script recommendations.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Python</span><span class="tag">NLTK / VADER</span><span class="tag">TextBlob</span><span class="tag">Statsmodels</span></div>
+                    <div class="btn-row">
+                        <a href="assets/Jawan_Audience_Perception_Analysis.pdf" download class="btn btn-secondary">Download Report (PDF)</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">Personal &amp; Coursework Portfolio</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">ML Portfolio (15 Projects)</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Hands-on implementations across supervised learning, clustering, association rules, and NLP.</p>
+                    <ul class="bullet-list">
+                        <li>Regression, classification, K-Means RFM customer segmentation, and market basket analysis.</li>
+                        <li>NLP sentiment and text-mining projects across IMDb, Jawan, Anjuna Beach, Twitter, YouTube, and soya datasets.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">NLP</span></div>
+                    <div class="btn-row">
+                        <a href="https://github.com/ShariqueShafi/ML_Projects" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View GitHub Repo</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">Group Project · Deployed</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">CNC Shop Floor Digitization</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Replacing manual shop-floor logs with real-time digital tracking (guided by Dr. Shashi Kant Srivastava, IIM Sirmaur).</p>
+                    <ul class="bullet-list">
+                        <li>Built a tablet-first operator logging interface and real-time admin dashboard backed by Supabase.</li>
+                        <li>Deployed on a live CNC shop floor to capture downtime and production metrics directly into the database.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Supabase</span><span class="tag">Real-Time Dashboard</span><span class="tag">Operations</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. Finance & Modelling -->
+        <section>
+            <h2 class="section-heading">2. Finance &amp; Modelling</h2>
+            <div class="grid-2">
+                <article class="card">
+                    <span class="status-badge">MBA Coursework</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">Intrinsic Valuation of Artefact Projects Ltd.</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Estimating intrinsic equity value against prevailing market price.</p>
+                    <ul class="bullet-list">
+                        <li>Built a dynamic 3-statement financial model with FCFF/DCF valuation, scenario, and sensitivity analysis.</li>
+                        <li>Estimated fair value at <strong>&#8377;57.57/share vs &#8377;100</strong> market price, cross-checked via peer multiples (P/E, P/B, EV/EBITDA).</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Excel</span><span class="tag">DCF / FCFF</span><span class="tag">3-Statement Model</span></div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">MBA Coursework</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">Financial Analysis of 7 Indian Power Sector Companies</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Comparing capital efficiency, project viability, and payout policies across public and private utilities.</p>
+                    <ul class="bullet-list">
+                        <li>Evaluated WACC, NPV, and ROCE across 7 firms, identifying positive-NPV projects such as NTPC's North Karanpura TPP.</li>
+                        <li>Benchmarked capital structure and dividend payouts (e.g., Adani Power leverage vs Power Grid's 70% payout).</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Excel</span><span class="tag">WACC / NPV</span><span class="tag">ROCE</span></div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">Group Project (9 Members) · Hypothetical Model</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">PPP Project — Vijayawada–Chennai Dedicated Freight Corridor</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Structuring a hypothetical greenfield rail PPP under a DBFOT framework.</p>
+                    <ul class="bullet-list">
+                        <li>Modelled a <strong>&#8377;17,336 crore</strong>, 452 km corridor over a 35-year concession with 3:1 debt–equity and 40% VGF.</li>
+                        <li>Estimated <strong>11.87% project IRR</strong> and <strong>15.93% equity IRR</strong> using usage-based revenue streams.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Excel</span><span class="tag">Project Finance</span><span class="tag">PPP / DBFOT</span></div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">Group Project (7 Members)</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">Project Finance Case — Nova Bharat (NBEIL) &amp; Bhadla Solar</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Debt-sizing, waterfall modelling, and transmission analysis for Indian power infrastructure.</p>
+                    <ul class="bullet-list">
+                        <li>Modelled a <strong>&#8377;13.86 bn</strong> coal-fired power SPV with cash flow waterfall, DSCR, IRR sensitivity, and syndication structure.</li>
+                        <li>Completed a companion deep-dive on Bhadla (Rajasthan) solar transmission capacity.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Excel</span><span class="tag">DSCR</span><span class="tag">Cash Flow Waterfall</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. Built with AI Coding Agents -->
+        <section>
+            <h2 class="section-heading">3. Built with AI Coding Agents</h2>
+            <div class="grid-2">
+                <article class="card">
+                    <span class="status-badge">In Progress · Personal project, built with agentic AI workflows</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">Shams Tailors ERP / CRM</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Tablet-first order, measurement, and customer management tool built for his father's tailor shop.</p>
+                    <ul class="bullet-list">
+                        <li>Directed AI coding agents to design a tablet-friendly workflow for order tracking and customer records.</li>
+                        <li>Currently in active development.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Agentic AI Workflows</span><span class="tag">Tablet-First UI</span></div>
+                </article>
+
+                <article class="card">
+                    <span class="status-badge">Personal project, built with agentic AI workflows</span>
+                    <h3 style="margin-top:0.75rem; font-size:1.3rem;">TorrentStream</h3>
+                    <p style="color:var(--text-secondary); margin-top:0.4rem;">Private, login-gated personal media streaming application.</p>
+                    <ul class="bullet-list">
+                        <li>Built end-to-end by directing AI coding agents with React, Node.js, FFmpeg/HLS transcoding, Cloudflare R2, and Cloudflare Workers.</li>
+                        <li>Restricted to personal use behind authentication.</li>
+                    </ul>
+                    <div class="tag-list"><span class="tag">Agentic AI Workflows</span><span class="tag">HLS / FFmpeg</span><span class="tag">Cloudflare</span></div>
+                    <div class="btn-row">
+                        <a href="https://github.com/ShariqueShafi/TorrentStream" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View GitHub Repo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Sharique Shafi. Designed and built with AI coding agents (Antigravity). Hosted on Netlify.</span>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/shariqueshafi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/ShariqueShafi" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:shariqueshafi5@gmail.com">shariqueshafi5@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

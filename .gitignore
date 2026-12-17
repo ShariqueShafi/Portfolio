@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+__MACOSX/
+.Rhistory
+.vscode/
+node_modules/
+Sharique Shafi (Portfolio)/
+Sharique's Photo/
+*.log

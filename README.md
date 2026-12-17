@@ -1,49 +1,36 @@
-# Sharique Shafi - Interactive Portfolio
+# Sharique Shafi — Personal Portfolio
 
-Welcome to the source code of my interactive, cinematic personal portfolio. This website is designed to be an immersive experience that blends data, design, and storytelling, reflecting my background in business analytics, financial modeling, and AI marketing.
+Personal portfolio website for **Sharique Shafi** (MBA, Finance & IT, IIM Sirmaur), focused on **Data Analytics, Data Science, AI/ML, FP&A, and Founder's Office** roles.
 
-## Features
+**Built with AI coding agents** (Antigravity).
 
-- **Cinematic Experience**: A dark, atmospheric design with custom grain effects, glowing accents, and elegant typography (Playfair Display & DM Sans).
-- **Scroll-Triggered Animations**: Powered by [GSAP (GreenSock)](https://gsap.com/) and ScrollTrigger, the site features smooth fade-ins, stagger effects, and dynamic element reveals as you scroll.
-- **Dynamic Avatar Background**: A unique, sticky portrait avatar that crossfades smoothly between different contextual images as you progress through each chapter of my professional journey.
-- **Responsive Layout**: Carefully tuned media queries ensure a seamless experience across desktop, tablet, and mobile mobile devices, with intelligent stacking and dynamic typography scaling.
-- **Interactive Contact Form**: Fully functional client-side form submission using [EmailJS](https://www.emailjs.com/), complete with validation, loading states, and a sleek toast notification system.
-- **Modern UI Elements**: Custom cursors, glowing "ghost" buttons, frosted glass navigation bars (`backdrop-filter`), and sophisticated blend modes (`mix-blend-mode: lighten`).
+## Pages
 
-## Technology Stack
+- `index.html` — Hero, key metrics, verified skill tags, role preferences, embedded resume preview, and section cards
+- `about.html` — Bio, project-based AI/ML context, languages, and interests
+- `education.html` — Academic credentials (MBA 58.6%, B.Com Hons. 72.1%, Class XII 84.8%, Class X 81.0%)
+- `experience.html` — PAPN summer internship, Urooj Finance & Operations Associate, and Positions of Responsibility
+- `projects.html` — AI & ML, Finance & Modelling, and tools built with AI coding agents
+- `skills.html` — Verified skill levels and 8 backed certifications with verification links
+- `achievements.html` — National Social Enterprise Idea Challenge (1st Runner-up) and B.Com academic honours
+- `media.html` — Graphic design posters, brochures, event teasers, reels, short film, photography links, and AI video
+- `contact.html` — Direct email, social links, and contact form with honeypot spam protection
+- `404.html` — Custom not-found page
 
-- **HTML5**: Semantic structure and modern markup.
-- **CSS3**: Vanilla CSS with custom properties (variables), Flexbox/Grid layouts, advanced animations, filters, and blend modes.
-- **JavaScript (ES6+)**: Vanilla JS for DOM manipulation, form handling, and integrating external libraries.
-- **GSAP 3**: Core animation engine for scroll-linked visual storytelling.
-- **EmailJS**: Serverless email transmission for the contact form.
+## Run Locally
 
-## Getting Started
-
-To view the portfolio locally:
-
-1. Clone this repository or download the source code.
-2. The project uses standard web technologies and requires no build step. Simply open `index.html` in any modern web browser.
-3. For the best experience, run a local development server (e.g., using Python or the VS Code Live Server extension) to avoid any local file protocol (`file://`) restrictions, especially for external assets or API calls.
-   
 ```bash
-# Example using Python 3
-python3 -m http.server 8000
+python3 -m http.server 8080
 ```
-Then visit `http://localhost:8000` in your browser.
 
-## Project Structure
+Then open `http://localhost:8080` in your browser.
 
-- `index.html`: The main structural document containing all scenes and content.
-- `style.css`: The comprehensive styling rules, animations, and responsive media queries.
-- `main.js`: The interactive logic, including GSAP ScrollTrigger configuration and EmailJS form handling.
-- `assets/`: Contains the images, resumes, and other multimedia assets used throughout the site (e.g., `avatar-s0.png` through `avatar-s8.png`).
+## Deployment
+
+Hosted as a static site on **Netlify**, connected to the `main` branch of `https://github.com/ShariqueShafi/Portfolio`.
 
 ## Contact
 
-Feel free to connect with me or reach out through the contact form on the website!
-
-**Sharique Shafi**
-- **Email**: shariqueshafi5@gmail.com
-- **LinkedIn / GitHub**: Links available in the footer of the portfolio.
+- **Email:** shariqueshafi5@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/shariqueshafi
+- **GitHub:** https://github.com/ShariqueShafi
