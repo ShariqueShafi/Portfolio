@@ -37,11 +37,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Contact form: instant mailto + Gmail compose link + optional Netlify Forms POST
+    // Contact form: EmailJS with auto-reply + mailto/Gmail fallback
     const contactForm = document.getElementById('contact-form');
     const formStatus = document.getElementById('form-status');
     if (contactForm && formStatus) {
-        contactForm.addEventListener('submit', (e) => {
+        if (typeof emailjs !== 'undefined') {
+            emailjs.init({ publicKey: 'JZvqmGFRL-LsrdRrO' });
+        }
+
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             const hp = contactForm.querySelector('input[name="bot-field"]');
             if (hp && hp.value.trim() !== '') {
@@ -51,29 +55,30 @@ document.addEventListener('DOMContentLoaded', () => {
             const email = contactForm.querySelector('#email').value.trim();
             const subject = contactForm.querySelector('#subject').value.trim() || 'Portfolio Inquiry';
             const message = contactForm.querySelector('#message').value.trim();
-            const fullBody = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
 
-            // Best-effort background submit to Netlify Forms if enabled
-            if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
-                const payload = new URLSearchParams({
-                    'form-name': 'contact',
-                    name,
-                    email,
+            if (submitBtn) submitBtn.disabled = true;
+            formStatus.textContent = 'Sending message...';
+
+            try {
+                if (typeof emailjs === 'undefined') {
+                    throw new Error('EmailJS SDK not loaded');
+                }
+                await emailjs.send('portfolio', 'template_fe9jm27', {
+                    from_name: name,
+                    from_email: email,
                     subject,
                     message
                 });
-                fetch('/', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                    body: payload.toString()
-                }).catch(() => {});
+                formStatus.textContent = 'Message sent! Thank you for reaching out — a confirmation has been sent to your email.';
+                contactForm.reset();
+            } catch (err) {
+                const fullBody = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+                const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=shariqueshafi5@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullBody)}`;
+                formStatus.innerHTML = `Could not send automatically. <a href="${gmailUrl}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">Click here to send via Gmail</a> or email shariqueshafi5@gmail.com.`;
+            } finally {
+                if (submitBtn) submitBtn.disabled = false;
             }
-
-            const mailtoUrl = `mailto:shariqueshafi5@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullBody)}`;
-            const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=shariqueshafi5@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullBody)}`;
-
-            window.location.href = mailtoUrl;
-            formStatus.innerHTML = `Opening your email app. Using Gmail in browser? <a href="${gmailUrl}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">Click here to send via Gmail</a>.`;
         });
     }
 });
