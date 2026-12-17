@@ -65,6 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     throw new Error('EmailJS SDK not loaded');
                 }
                 await emailjs.send('portfolio', 'template_fe9jm27', {
+                    name,
                     from_name: name,
                     from_email: email,
                     subject,
