@@ -37,26 +37,51 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Contact form with honeypot + mailto fallback
+    // Contact form: AJAX submit via FormSubmit with mailto fallback
     const contactForm = document.getElementById('contact-form');
     const formStatus = document.getElementById('form-status');
     if (contactForm && formStatus) {
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
             const hp = contactForm.querySelector('input[name="bot-field"]');
             if (hp && hp.value.trim() !== '') {
-                e.preventDefault();
                 return;
             }
-            // If running locally (not Netlify Forms), open mailto fallback cleanly
-            if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-                e.preventDefault();
-                const name = contactForm.querySelector('#name').value.trim();
-                const email = contactForm.querySelector('#email').value.trim();
-                const subject = contactForm.querySelector('#subject').value.trim();
-                const message = contactForm.querySelector('#message').value.trim();
+            const name = contactForm.querySelector('#name').value.trim();
+            const email = contactForm.querySelector('#email').value.trim();
+            const subject = contactForm.querySelector('#subject').value.trim();
+            const message = contactForm.querySelector('#message').value.trim();
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+            if (submitBtn) submitBtn.disabled = true;
+            formStatus.textContent = 'Sending message...';
+
+            try {
+                const res = await fetch('https://formsubmit.co/ajax/shariqueshafi5@gmail.com', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        name,
+                        email,
+                        _subject: subject || 'Portfolio Contact',
+                        message
+                    })
+                });
+                if (res.ok) {
+                    formStatus.textContent = 'Message sent! Thank you for reaching out.';
+                    contactForm.reset();
+                } else {
+                    throw new Error('Form submission failed');
+                }
+            } catch (err) {
                 const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
                 window.location.href = `mailto:shariqueshafi5@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
                 formStatus.textContent = 'Opening your email client to send to shariqueshafi5@gmail.com.';
+            } finally {
+                if (submitBtn) submitBtn.disabled = false;
             }
         });
     }
