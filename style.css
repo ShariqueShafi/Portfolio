@@ -385,17 +385,17 @@ select:focus-visible {
 }
 
 .hero-visual {
-    flex: 0.7;
+    flex: 0.9;
     display: flex;
     justify-content: center;
 }
 
 .headshot-frame {
-    width: 260px;
-    height: 320px;
+    width: 340px;
+    height: 380px;
     border-radius: var(--card-radius);
     overflow: hidden;
-    background: radial-gradient(circle at 50% 40%, var(--accent-subtle), transparent 72%);
+    background: radial-gradient(circle at 50% 45%, var(--accent-subtle), transparent 72%);
 }
 
 .headshot-frame img {
@@ -419,8 +419,8 @@ select:focus-visible {
         justify-content: center;
     }
     .headshot-frame {
-        width: 200px;
-        height: 240px;
+        width: 260px;
+        height: 290px;
     }
 }
 
